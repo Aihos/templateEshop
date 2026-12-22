@@ -55,3 +55,11 @@ yarn-error.log*
 ehthumbs.db
 Thumbs.db
 **/.DS_Store
+apps/backend/CONFIGURATION_RESEND.md
+apps/backend/README_RESEND.md
+apps/backend/RESEND_OFFICIAL_DOCS.md
+apps/backend/docs/HOW_TO_USE_RESEND.md
+apps/backend/docs/RESEND_FINAL_SETUP.md
+apps/backend/docs/RESEND_INTEGRATION.md
+apps/backend/docs/RESEND_SETUP_COMPLETE.md
+apps/backend/src/modules/resend/EXAMPLES.md
